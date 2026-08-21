@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#255c43" />
+  <text
+    x="32"
+    y="39"
+    fill="#fffdf4"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="18"
+    font-weight="700"
+    letter-spacing="1"
+    text-anchor="middle"
+  >JAP</text>
+  <path
+    d="M18 19c4-7 12-3 12 5 0-8 8-12 12-5 4 7-3 15-12 22-9-7-16-15-12-22Z"
+    fill="none"
+    stroke="#8fd45a"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
